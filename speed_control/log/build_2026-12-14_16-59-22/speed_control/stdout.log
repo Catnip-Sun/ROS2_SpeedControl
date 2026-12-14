@@ -1,0 +1,26 @@
+[35m[1mConsolidate compiler generated dependencies of target car[0m
+[35m[1mConsolidate compiler generated dependencies of target controller[0m
+[ 50%] Built target car
+[ 75%] [32mBuilding CXX object CMakeFiles/controller.dir/src/controller.cpp.o[0m
+[100%] [32m[1mLinking CXX executable controller[0m
+[100%] Built target controller
+-- Install configuration: ""
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/lib/speed_control/controller
+-- Set runtime path of "/home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/lib/speed_control/controller" to ""
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/lib/speed_control/car
+-- Set runtime path of "/home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/lib/speed_control/car" to ""
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/ament_index/resource_index/package_run_dependencies/speed_control
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/ament_index/resource_index/parent_prefix_path/speed_control
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/environment/ament_prefix_path.sh
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/environment/ament_prefix_path.dsv
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/environment/path.sh
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/environment/path.dsv
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/local_setup.bash
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/local_setup.sh
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/local_setup.zsh
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/local_setup.dsv
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/package.dsv
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/ament_index/resource_index/packages/speed_control
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/cmake/speed_controlConfig.cmake
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/cmake/speed_controlConfig-version.cmake
+-- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/package.xml

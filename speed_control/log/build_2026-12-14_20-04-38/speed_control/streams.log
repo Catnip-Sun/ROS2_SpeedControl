@@ -1,0 +1,32 @@
+[0.028s] Invoking command in '/home/japser/practise/ROS2_SpeedControl/speed_control/build/speed_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/speed_control/build/speed_control -- -j6 -l6
+[0.123s] [35m[1mConsolidate compiler generated dependencies of target car[0m
+[0.124s] [35m[1mConsolidate compiler generated dependencies of target controller[0m
+[0.166s] [ 25%] [32mBuilding CXX object CMakeFiles/controller.dir/src/controller.cpp.o[0m
+[0.174s] [ 50%] [32mBuilding CXX object CMakeFiles/car.dir/src/car.cpp.o[0m
+[7.427s] [ 75%] [32m[1mLinking CXX executable controller[0m
+[7.771s] [ 75%] Built target controller
+[13.287s] [100%] [32m[1mLinking CXX executable car[0m
+[13.892s] [100%] Built target car
+[13.914s] Invoked command in '/home/japser/practise/ROS2_SpeedControl/speed_control/build/speed_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/speed_control/build/speed_control -- -j6 -l6
+[13.933s] Invoking command in '/home/japser/practise/ROS2_SpeedControl/speed_control/build/speed_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/speed_control/build/speed_control
+[13.946s] -- Install configuration: ""
+[13.946s] -- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/lib/speed_control/controller
+[13.949s] -- Set runtime path of "/home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/lib/speed_control/controller" to ""
+[13.949s] -- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/lib/speed_control/car
+[13.954s] -- Set runtime path of "/home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/lib/speed_control/car" to ""
+[13.954s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/ament_index/resource_index/package_run_dependencies/speed_control
+[13.954s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/ament_index/resource_index/parent_prefix_path/speed_control
+[13.955s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/environment/ament_prefix_path.sh
+[13.955s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/environment/ament_prefix_path.dsv
+[13.955s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/environment/path.sh
+[13.956s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/environment/path.dsv
+[13.956s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/local_setup.bash
+[13.956s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/local_setup.sh
+[13.959s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/local_setup.zsh
+[13.959s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/local_setup.dsv
+[13.960s] -- Installing: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/package.dsv
+[13.960s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/ament_index/resource_index/packages/speed_control
+[13.960s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/cmake/speed_controlConfig.cmake
+[13.961s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/cmake/speed_controlConfig-version.cmake
+[13.961s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/speed_control/install/speed_control/share/speed_control/package.xml
+[13.962s] Invoked command in '/home/japser/practise/ROS2_SpeedControl/speed_control/build/speed_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/speed_control/build/speed_control

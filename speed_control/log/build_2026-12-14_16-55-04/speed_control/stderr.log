@@ -1,0 +1,12 @@
+/usr/bin/ld/usr/bin/ld: : /usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o/usr/lib/gcc/x86_64-linux-gnu/11/../../../x86_64-linux-gnu/Scrt1.o: in function `: in function `_start_start':
+':
+((.text.text+0x+0x1b1b)): undefined reference to `: undefined reference to `mainmain'
+'
+collect2: error: ld returned 1 exit status
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/car.dir/build.make:151：car] 错误 1
+gmake[2]: *** [CMakeFiles/controller.dir/build.make:151：controller] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/controller.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/car.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2
