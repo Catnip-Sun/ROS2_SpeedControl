@@ -1,0 +1,6 @@
+{
+  "package_name": "interfaces",
+  "non_idl_tuples": [
+    "/home/japser/practise/ROS2_SpeedControl/interfaces:srv/ChangeSpeed.srv"
+  ]
+}

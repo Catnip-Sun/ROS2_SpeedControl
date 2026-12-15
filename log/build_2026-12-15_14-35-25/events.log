@@ -1,0 +1,307 @@
+[0.000000] (-) TimerEvent: {}
+[0.000668] (interfaces) JobQueued: {'identifier': 'interfaces', 'dependencies': OrderedDict()}
+[0.000787] (speed_control) JobQueued: {'identifier': 'speed_control', 'dependencies': OrderedDict([('interfaces', '/home/japser/practise/ROS2_SpeedControl/install/interfaces')])}
+[0.000912] (interfaces) JobStarted: {'identifier': 'interfaces'}
+[0.017491] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'cmake'}
+[0.020100] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'build'}
+[0.020259] (interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/japser/practise/ROS2_SpeedControl/build/interfaces', '--', '-j6', '-l6'], 'cwd': '/home/japser/practise/ROS2_SpeedControl/build/interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'japser'), ('LC_TIME', 'zh_CN.UTF-8'), ('DDSGEN', '/home/japser/Ros2/fastdds_ws/src/fastddsgen/scripts'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/japser'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/japser/practise/ROS2_SpeedControl/speed_control'), ('TERM_PROGRAM_VERSION', '1.148.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1365'), ('BUNDLED_DEBUGPY_PATH', '/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install:/home/japser/Ros2/fastdds_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'japser'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'japser'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/japser/Ros2/fastdds_ws/gradle-6.4/bin/:/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/japser/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim:/home/japser/Ros2/fastdds_ws/gradle-6.4/bin/'), ('SESSION_MANAGER', 'local/japser-virtual-machine:@/tmp/.ICE-unix/1339,unix/japser-virtual-machine:/tmp/.ICE-unix/1339'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8e9477dd_81fa_42b3_a3e1_ede525f5f619'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c407d3b72ddf9312.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/japser/.config/Code/User/workspaceStorage/e64e6e337f17d7e7dd0bd16bdd034c9e/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.J57F03'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9b4dde7bf1.sock'), ('GNOME_TERMINAL_SERVICE', ':1.118'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install/speed_control:/home/japser/practise/ROS2_SpeedControl/install/interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/japser/practise/ROS2_SpeedControl/build/interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'a9c545af32cfa16ce8dae4e1b4116471'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install/speed_control:/home/japser/practise/ROS2_SpeedControl/install/interfaces:/opt/ros/humble')]), 'shell': False}
+[0.101650] (-) TimerEvent: {}
+[0.137260] (interfaces) StdoutLine: {'line': b'[  3%] Built target interfaces__cpp\n'}
+[0.146978] (interfaces) StdoutLine: {'line': b'[ 12%] Built target interfaces__rosidl_generator_c\n'}
+[0.152818] (interfaces) StdoutLine: {'line': b'[ 15%] Built target interfaces__rs\n'}
+[0.167700] (interfaces) StdoutLine: {'line': b'[ 15%] Built target ament_cmake_python_copy_interfaces\n'}
+[0.201865] (-) TimerEvent: {}
+[0.208239] (interfaces) StdoutLine: {'line': b'[ 25%] Built target interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[0.214975] (interfaces) StdoutLine: {'line': b'[ 34%] Built target interfaces__rosidl_typesupport_introspection_cpp\n'}
+[0.219481] (interfaces) StdoutLine: {'line': b'[ 43%] Built target interfaces__rosidl_typesupport_fastrtps_c\n'}
+[0.224203] (interfaces) StdoutLine: {'line': b'[ 53%] Built target interfaces__rosidl_typesupport_c\n'}
+[0.232825] (interfaces) StdoutLine: {'line': b'[ 62%] Built target interfaces__rosidl_typesupport_cpp\n'}
+[0.236116] (interfaces) StdoutLine: {'line': b'[ 71%] Built target interfaces__rosidl_typesupport_introspection_c\n'}
+[0.282021] (interfaces) StdoutLine: {'line': b'[ 71%] Built target interfaces\n'}
+[0.302007] (-) TimerEvent: {}
+[0.326741] (interfaces) StdoutLine: {'line': b'[ 75%] Built target interfaces__py\n'}
+[0.376654] (interfaces) StdoutLine: {'line': b'[ 81%] Built target interfaces__rosidl_generator_py\n'}
+[0.402194] (-) TimerEvent: {}
+[0.425064] (interfaces) StdoutLine: {'line': b'[ 87%] Built target interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.425604] (interfaces) StdoutLine: {'line': b'[ 93%] Built target interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[0.428194] (interfaces) StdoutLine: {'line': b'[100%] Built target interfaces__rosidl_typesupport_c__pyext\n'}
+[0.502478] (-) TimerEvent: {}
+[0.603143] (-) TimerEvent: {}
+[0.624127] (interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[0.625282] (interfaces) StdoutLine: {'line': b'writing interfaces.egg-info/PKG-INFO\n'}
+[0.626052] (interfaces) StdoutLine: {'line': b'writing dependency_links to interfaces.egg-info/dependency_links.txt\n'}
+[0.626402] (interfaces) StdoutLine: {'line': b'writing top-level names to interfaces.egg-info/top_level.txt\n'}
+[0.630006] (interfaces) StdoutLine: {'line': b"reading manifest file 'interfaces.egg-info/SOURCES.txt'\n"}
+[0.630942] (interfaces) StdoutLine: {'line': b"writing manifest file 'interfaces.egg-info/SOURCES.txt'\n"}
+[0.677949] (interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_interfaces_egg\n'}
+[0.697663] (interfaces) CommandEnded: {'returncode': 0}
+[0.699152] (interfaces) JobProgress: {'identifier': 'interfaces', 'progress': 'install'}
+[0.703363] (-) TimerEvent: {}
+[0.715588] (interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/japser/practise/ROS2_SpeedControl/build/interfaces'], 'cwd': '/home/japser/practise/ROS2_SpeedControl/build/interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'japser'), ('LC_TIME', 'zh_CN.UTF-8'), ('DDSGEN', '/home/japser/Ros2/fastdds_ws/src/fastddsgen/scripts'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/japser'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/japser/practise/ROS2_SpeedControl/speed_control'), ('TERM_PROGRAM_VERSION', '1.148.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1365'), ('BUNDLED_DEBUGPY_PATH', '/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install:/home/japser/Ros2/fastdds_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'japser'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'japser'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/japser/Ros2/fastdds_ws/gradle-6.4/bin/:/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/japser/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim:/home/japser/Ros2/fastdds_ws/gradle-6.4/bin/'), ('SESSION_MANAGER', 'local/japser-virtual-machine:@/tmp/.ICE-unix/1339,unix/japser-virtual-machine:/tmp/.ICE-unix/1339'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8e9477dd_81fa_42b3_a3e1_ede525f5f619'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c407d3b72ddf9312.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/japser/.config/Code/User/workspaceStorage/e64e6e337f17d7e7dd0bd16bdd034c9e/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.J57F03'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9b4dde7bf1.sock'), ('GNOME_TERMINAL_SERVICE', ':1.118'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install/speed_control:/home/japser/practise/ROS2_SpeedControl/install/interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/japser/practise/ROS2_SpeedControl/build/interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'a9c545af32cfa16ce8dae4e1b4116471'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install/speed_control:/home/japser/practise/ROS2_SpeedControl/install/interfaces:/opt/ros/humble')]), 'shell': False}
+[0.730256] (interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.730540] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/ament_index/resource_index/rosidl_interfaces/interfaces\n'}
+[0.730812] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces\n'}
+[0.731280] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.731430] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.732068] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__functions.h\n'}
+[0.732220] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__type_support.h\n'}
+[0.732316] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__functions.c\n'}
+[0.732568] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__struct.h\n'}
+[0.732838] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/change_speed.h\n'}
+[0.733212] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.733308] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.733394] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/environment/library_path.sh\n'}
+[0.733681] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/environment/library_path.dsv\n'}
+[0.734503] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/libinterfaces__rosidl_generator_c.so\n'}
+[0.734784] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces\n'}
+[0.734920] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.735039] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.735132] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__rosidl_typesupport_fastrtps_c.h\n'}
+[0.735214] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.735292] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.735369] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[0.735447] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces\n'}
+[0.735531] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.735919] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.736014] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__type_support.c\n'}
+[0.736515] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__rosidl_typesupport_introspection_c.h\n'}
+[0.736955] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.737343] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.738004] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_c.so\n'}
+[0.738539] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/libinterfaces__rosidl_typesupport_c.so\n'}
+[0.739417] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces\n'}
+[0.739944] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.740089] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.740333] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__traits.hpp\n'}
+[0.741003] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__struct.hpp\n'}
+[0.741558] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__type_support.hpp\n'}
+[0.742017] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__builder.hpp\n'}
+[0.742215] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/change_speed.hpp\n'}
+[0.742548] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.742975] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.743102] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces\n'}
+[0.743189] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.743276] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.743359] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/dds_fastrtps\n'}
+[0.743442] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.743618] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg\n'}
+[0.743844] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.744030] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.744117] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces\n'}
+[0.744199] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv\n'}
+[0.744280] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail\n'}
+[0.744361] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__type_support.cpp\n'}
+[0.744448] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/include/interfaces/interfaces/srv/detail/change_speed__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.744640] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[0.744755] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so\n'}
+[0.744940] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/environment/pythonpath.sh\n'}
+[0.745031] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/environment/pythonpath.dsv\n'}
+[0.745115] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info\n'}
+[0.745197] (interfaces) StdoutLine: {'line': b'-- Installing: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.745278] (interfaces) StdoutLine: {'line': b'-- Installing: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.745358] (interfaces) StdoutLine: {'line': b'-- Installing: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[0.745438] (interfaces) StdoutLine: {'line': b'-- Installing: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.745622] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces\n'}
+[0.745842] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/libinterfaces__rosidl_generator_py.so\n'}
+[0.745947] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.746035] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/__init__.py\n'}
+[0.746120] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.746205] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.746448] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.746659] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv\n'}
+[0.746956] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/__init__.py\n'}
+[0.747123] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_change_speed_s.c\n'}
+[0.747216] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_change_speed.py\n'}
+[0.747297] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[0.747448] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.797699] (interfaces) StdoutLine: {'line': b"Listing '/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces'...\n"}
+[0.798164] (interfaces) StdoutLine: {'line': b"Listing '/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv'...\n"}
+[0.803537] (-) TimerEvent: {}
+[0.804052] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.804524] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.805245] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.806186] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/libinterfaces__rosidl_generator_py.so\n'}
+[0.806772] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/rust\n'}
+[0.807414] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/rust/build.rs\n'}
+[0.807829] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/rust/Cargo.toml\n'}
+[0.808296] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/rust/src\n'}
+[0.808589] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/rust/src/lib.rs\n'}
+[0.808952] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/rust/src/srv\n'}
+[0.809394] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/rust/src/srv/rmw.rs\n'}
+[0.809561] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/rust/src/srv.rs\n'}
+[0.809787] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/srv/ChangeSpeed.idl\n'}
+[0.810123] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/srv/ChangeSpeed.srv\n'}
+[0.810218] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/srv/ChangeSpeed_Request.msg\n'}
+[0.810650] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/srv/ChangeSpeed_Response.msg\n'}
+[0.811020] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/ament_index/resource_index/package_run_dependencies/interfaces\n'}
+[0.811435] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/ament_index/resource_index/parent_prefix_path/interfaces\n'}
+[0.811964] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/environment/ament_prefix_path.sh\n'}
+[0.812385] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/environment/ament_prefix_path.dsv\n'}
+[0.812825] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/environment/path.sh\n'}
+[0.813488] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/environment/path.dsv\n'}
+[0.814144] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/local_setup.bash\n'}
+[0.814414] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/local_setup.sh\n'}
+[0.814512] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/local_setup.zsh\n'}
+[0.814607] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/local_setup.dsv\n'}
+[0.814689] (interfaces) StdoutLine: {'line': b'-- Installing: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.dsv\n'}
+[0.814791] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/ament_index/resource_index/packages/interfaces\n'}
+[0.814872] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport.cmake\n'}
+[0.814945] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.815016] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.815088] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.815161] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.815232] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.815303] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport.cmake\n'}
+[0.815375] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.815455] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cppExport.cmake\n'}
+[0.815527] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.815609] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.815681] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.815822] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.815928] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[0.816005] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.816079] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport.cmake\n'}
+[0.816151] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.816222] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[0.816347] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.816445] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.816520] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.816595] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.816669] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.816767] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.816862] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[0.816936] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfacesConfig.cmake\n'}
+[0.817018] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/cmake/interfacesConfig-version.cmake\n'}
+[0.817094] (interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.xml\n'}
+[0.819325] (interfaces) CommandEnded: {'returncode': 0}
+[0.876977] (interfaces) JobEnded: {'identifier': 'interfaces', 'rc': 0}
+[0.879792] (speed_control) JobStarted: {'identifier': 'speed_control'}
+[0.897671] (speed_control) JobProgress: {'identifier': 'speed_control', 'progress': 'cmake'}
+[0.899086] (speed_control) JobProgress: {'identifier': 'speed_control', 'progress': 'build'}
+[0.900580] (speed_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/japser/practise/ROS2_SpeedControl/build/speed_control', '--', '-j6', '-l6'], 'cwd': '/home/japser/practise/ROS2_SpeedControl/build/speed_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'japser'), ('LC_TIME', 'zh_CN.UTF-8'), ('DDSGEN', '/home/japser/Ros2/fastdds_ws/src/fastddsgen/scripts'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/japser'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/japser/practise/ROS2_SpeedControl/speed_control'), ('TERM_PROGRAM_VERSION', '1.148.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1365'), ('BUNDLED_DEBUGPY_PATH', '/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install:/home/japser/Ros2/fastdds_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'japser'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'japser'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/japser/Ros2/fastdds_ws/gradle-6.4/bin/:/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/japser/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim:/home/japser/Ros2/fastdds_ws/gradle-6.4/bin/'), ('SESSION_MANAGER', 'local/japser-virtual-machine:@/tmp/.ICE-unix/1339,unix/japser-virtual-machine:/tmp/.ICE-unix/1339'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8e9477dd_81fa_42b3_a3e1_ede525f5f619'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c407d3b72ddf9312.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/japser/.config/Code/User/workspaceStorage/e64e6e337f17d7e7dd0bd16bdd034c9e/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.J57F03'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9b4dde7bf1.sock'), ('GNOME_TERMINAL_SERVICE', ':1.118'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install/speed_control:/home/japser/practise/ROS2_SpeedControl/install/interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/japser/practise/ROS2_SpeedControl/build/speed_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'a9c545af32cfa16ce8dae4e1b4116471'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces:/home/japser/practise/ROS2_SpeedControl/install/speed_control:/opt/ros/humble')]), 'shell': False}
+[0.903681] (-) TimerEvent: {}
+[0.988117] (speed_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target controller\x1b[0m\n'}
+[1.004202] (-) TimerEvent: {}
+[1.013892] (speed_control) StdoutLine: {'line': b'[ 50%] Built target car\n'}
+[1.023310] (speed_control) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/controller.dir/src/controller.cpp.o\x1b[0m\n'}
+[1.104399] (-) TimerEvent: {}
+[1.204851] (-) TimerEvent: {}
+[1.305362] (-) TimerEvent: {}
+[1.405797] (-) TimerEvent: {}
+[1.506502] (-) TimerEvent: {}
+[1.607013] (-) TimerEvent: {}
+[1.709850] (-) TimerEvent: {}
+[1.810380] (-) TimerEvent: {}
+[1.910867] (-) TimerEvent: {}
+[2.011391] (-) TimerEvent: {}
+[2.112055] (-) TimerEvent: {}
+[2.212557] (-) TimerEvent: {}
+[2.313072] (-) TimerEvent: {}
+[2.413622] (-) TimerEvent: {}
+[2.514201] (-) TimerEvent: {}
+[2.614773] (-) TimerEvent: {}
+[2.715311] (-) TimerEvent: {}
+[2.815873] (-) TimerEvent: {}
+[2.916371] (-) TimerEvent: {}
+[3.016821] (-) TimerEvent: {}
+[3.117293] (-) TimerEvent: {}
+[3.217782] (-) TimerEvent: {}
+[3.318467] (-) TimerEvent: {}
+[3.419163] (-) TimerEvent: {}
+[3.519686] (-) TimerEvent: {}
+[3.620335] (-) TimerEvent: {}
+[3.720926] (-) TimerEvent: {}
+[3.821511] (-) TimerEvent: {}
+[3.922171] (-) TimerEvent: {}
+[4.022727] (-) TimerEvent: {}
+[4.123292] (-) TimerEvent: {}
+[4.223759] (-) TimerEvent: {}
+[4.324330] (-) TimerEvent: {}
+[4.424899] (-) TimerEvent: {}
+[4.525379] (-) TimerEvent: {}
+[4.626513] (-) TimerEvent: {}
+[4.727224] (-) TimerEvent: {}
+[4.827748] (-) TimerEvent: {}
+[4.928332] (-) TimerEvent: {}
+[5.028851] (-) TimerEvent: {}
+[5.129370] (-) TimerEvent: {}
+[5.229871] (-) TimerEvent: {}
+[5.330382] (-) TimerEvent: {}
+[5.430845] (-) TimerEvent: {}
+[5.531314] (-) TimerEvent: {}
+[5.631837] (-) TimerEvent: {}
+[5.732287] (-) TimerEvent: {}
+[5.832742] (-) TimerEvent: {}
+[5.933285] (-) TimerEvent: {}
+[6.033885] (-) TimerEvent: {}
+[6.134491] (-) TimerEvent: {}
+[6.235107] (-) TimerEvent: {}
+[6.335694] (-) TimerEvent: {}
+[6.436542] (-) TimerEvent: {}
+[6.537086] (-) TimerEvent: {}
+[6.637699] (-) TimerEvent: {}
+[6.738316] (-) TimerEvent: {}
+[6.838788] (-) TimerEvent: {}
+[6.939389] (-) TimerEvent: {}
+[7.039905] (-) TimerEvent: {}
+[7.140390] (-) TimerEvent: {}
+[7.240914] (-) TimerEvent: {}
+[7.341439] (-) TimerEvent: {}
+[7.441934] (-) TimerEvent: {}
+[7.542403] (-) TimerEvent: {}
+[7.642793] (-) TimerEvent: {}
+[7.743300] (-) TimerEvent: {}
+[7.843776] (-) TimerEvent: {}
+[7.944292] (-) TimerEvent: {}
+[8.044743] (-) TimerEvent: {}
+[8.145266] (-) TimerEvent: {}
+[8.245719] (-) TimerEvent: {}
+[8.346367] (-) TimerEvent: {}
+[8.446877] (-) TimerEvent: {}
+[8.547422] (-) TimerEvent: {}
+[8.648073] (-) TimerEvent: {}
+[8.749370] (-) TimerEvent: {}
+[8.850084] (-) TimerEvent: {}
+[8.950648] (-) TimerEvent: {}
+[9.051531] (-) TimerEvent: {}
+[9.152100] (-) TimerEvent: {}
+[9.252549] (-) TimerEvent: {}
+[9.353034] (-) TimerEvent: {}
+[9.453445] (-) TimerEvent: {}
+[9.553857] (-) TimerEvent: {}
+[9.654274] (-) TimerEvent: {}
+[9.754722] (-) TimerEvent: {}
+[9.855221] (-) TimerEvent: {}
+[9.955648] (-) TimerEvent: {}
+[10.038124] (speed_control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable controller\x1b[0m\n'}
+[10.055844] (-) TimerEvent: {}
+[10.156348] (-) TimerEvent: {}
+[10.256782] (-) TimerEvent: {}
+[10.357360] (-) TimerEvent: {}
+[10.387220] (speed_control) StdoutLine: {'line': b'[100%] Built target controller\n'}
+[10.409111] (speed_control) CommandEnded: {'returncode': 0}
+[10.410601] (speed_control) JobProgress: {'identifier': 'speed_control', 'progress': 'install'}
+[10.412151] (speed_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/japser/practise/ROS2_SpeedControl/build/speed_control'], 'cwd': '/home/japser/practise/ROS2_SpeedControl/build/speed_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'japser'), ('LC_TIME', 'zh_CN.UTF-8'), ('DDSGEN', '/home/japser/Ros2/fastdds_ws/src/fastddsgen/scripts'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/japser'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('OLDPWD', '/home/japser/practise/ROS2_SpeedControl/speed_control'), ('TERM_PROGRAM_VERSION', '1.148.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1365'), ('BUNDLED_DEBUGPY_PATH', '/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install:/home/japser/Ros2/fastdds_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'japser'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'japser'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/japser/Ros2/fastdds_ws/gradle-6.4/bin/:/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/japser/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim:/home/japser/Ros2/fastdds_ws/gradle-6.4/bin/'), ('SESSION_MANAGER', 'local/japser-virtual-machine:@/tmp/.ICE-unix/1339,unix/japser-virtual-machine:/tmp/.ICE-unix/1339'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8e9477dd_81fa_42b3_a3e1_ede525f5f619'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/japser/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-c407d3b72ddf9312.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/japser/.config/Code/User/workspaceStorage/e64e6e337f17d7e7dd0bd16bdd034c9e/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.J57F03'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9b4dde7bf1.sock'), ('GNOME_TERMINAL_SERVICE', ':1.118'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install/speed_control:/home/japser/practise/ROS2_SpeedControl/install/interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/japser/practise/ROS2_SpeedControl/build/speed_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'a9c545af32cfa16ce8dae4e1b4116471'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/japser/practise/ROS2_SpeedControl/install/interfaces:/home/japser/practise/ROS2_SpeedControl/install/speed_control:/opt/ros/humble')]), 'shell': False}
+[10.426725] (speed_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.427345] (speed_control) StdoutLine: {'line': b'-- Installing: /home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/speed_control/controller\n'}
+[10.429654] (speed_control) StdoutLine: {'line': b'-- Set runtime path of "/home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/speed_control/controller" to ""\n'}
+[10.430120] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/speed_control/car\n'}
+[10.430512] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/ament_index/resource_index/package_run_dependencies/speed_control\n'}
+[10.430894] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/ament_index/resource_index/parent_prefix_path/speed_control\n'}
+[10.431157] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/environment/ament_prefix_path.sh\n'}
+[10.431414] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/environment/ament_prefix_path.dsv\n'}
+[10.431604] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/environment/path.sh\n'}
+[10.431700] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/environment/path.dsv\n'}
+[10.431950] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/local_setup.bash\n'}
+[10.432045] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/local_setup.sh\n'}
+[10.432422] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/local_setup.zsh\n'}
+[10.432620] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/local_setup.dsv\n'}
+[10.432712] (speed_control) StdoutLine: {'line': b'-- Installing: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.dsv\n'}
+[10.432962] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/ament_index/resource_index/packages/speed_control\n'}
+[10.433145] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/cmake/speed_controlConfig.cmake\n'}
+[10.433323] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/cmake/speed_controlConfig-version.cmake\n'}
+[10.433413] (speed_control) StdoutLine: {'line': b'-- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.xml\n'}
+[10.435813] (speed_control) CommandEnded: {'returncode': 0}
+[10.456286] (speed_control) JobEnded: {'identifier': 'speed_control', 'rc': 0}
+[10.457975] (-) TimerEvent: {}
+[10.458115] (-) EventReactorShutdown: {}

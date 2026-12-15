@@ -1,0 +1,28 @@
+[0.022s] Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control': CMAKE_PREFIX_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces:/home/japser/practise/ROS2_SpeedControl/install/speed_control:/opt/ros/humble /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/speed_control -- -j6 -l6
+[0.108s] [35m[1mConsolidate compiler generated dependencies of target controller[0m
+[0.134s] [ 50%] Built target car
+[0.144s] [ 75%] [32mBuilding CXX object CMakeFiles/controller.dir/src/controller.cpp.o[0m
+[9.158s] [100%] [32m[1mLinking CXX executable controller[0m
+[9.508s] [100%] Built target controller
+[9.530s] Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control' returned '0': CMAKE_PREFIX_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces:/home/japser/practise/ROS2_SpeedControl/install/speed_control:/opt/ros/humble /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/speed_control -- -j6 -l6
+[9.533s] Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control': CMAKE_PREFIX_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces:/home/japser/practise/ROS2_SpeedControl/install/speed_control:/opt/ros/humble /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/build/speed_control
+[9.547s] -- Install configuration: ""
+[9.548s] -- Installing: /home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/speed_control/controller
+[9.550s] -- Set runtime path of "/home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/speed_control/controller" to ""
+[9.550s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/speed_control/car
+[9.551s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/ament_index/resource_index/package_run_dependencies/speed_control
+[9.551s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/ament_index/resource_index/parent_prefix_path/speed_control
+[9.551s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/environment/ament_prefix_path.sh
+[9.552s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/environment/ament_prefix_path.dsv
+[9.552s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/environment/path.sh
+[9.552s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/environment/path.dsv
+[9.552s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/local_setup.bash
+[9.552s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/local_setup.sh
+[9.553s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/local_setup.zsh
+[9.553s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/local_setup.dsv
+[9.553s] -- Installing: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.dsv
+[9.553s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/ament_index/resource_index/packages/speed_control
+[9.553s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/cmake/speed_controlConfig.cmake
+[9.553s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/cmake/speed_controlConfig-version.cmake
+[9.554s] -- Up-to-date: /home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.xml
+[9.557s] Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control' returned '0': CMAKE_PREFIX_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces:/home/japser/practise/ROS2_SpeedControl/install/speed_control:/opt/ros/humble /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/build/speed_control

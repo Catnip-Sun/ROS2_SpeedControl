@@ -1,0 +1,27 @@
+[35m[1mConsolidate compiler generated dependencies of target controller[0m
+[ 50%] Built target car
+[ 75%] [32mBuilding CXX object CMakeFiles/controller.dir/src/controller.cpp.o[0m
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:[m[K In member function ‘[01m[Kvoid Controller::SendSpeed()[m[K’:
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:18:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class rclcpp::Service<interfaces::srv::ChangeSpeed>[m[K’ {aka ‘[01m[Kclass rclcpp::Service<interfaces::srv::ChangeSpeed>[m[K’} has no member named ‘[01m[Kwait_for_service[m[K’
+   18 |         if (!srv_->[01;31m[Kwait_for_service[m[K(std::chrono::seconds(1))) {
+      |                    [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:[m[K In constructor ‘[01m[KController::Controller(std::string)[m[K’:
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:27:64:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KController::create_service<interfaces::srv::ChangeSpeed>(const char [11])[m[K’
+   27 | [01;31m[Khis->create_service<interfaces::srv::ChangeSpeed>("/set_speed")[m[K;
+      | [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:267:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class ServiceT, class CallbackT> typename rclcpp::Service<ServiceT>::SharedPtr rclcpp::Node::create_service(const string&, CallbackT&&, const rmw_qos_profile_t&, rclcpp::CallbackGroup::SharedPtr)[m[K’
+  267 |   [01;36m[Kcreate_service[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:267:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:27:64:[m[K [01;36m[Knote: [m[K  candidate expects 4 arguments, 1 provided
+   27 | [01;36m[Khis->create_service<interfaces::srv::ChangeSpeed>("/set_speed")[m[K;
+      | [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/controller.dir/build.make:76：CMakeFiles/controller.dir/src/controller.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/controller.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

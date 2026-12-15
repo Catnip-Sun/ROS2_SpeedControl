@@ -1,0 +1,12 @@
+[0.022s] Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble LD_LIBRARY_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/speed_control -- -j6 -l6
+[0.109s] [35m[1mConsolidate compiler generated dependencies of target controller[0m
+[0.138s] [ 50%] Built target car
+[0.142s] [ 75%] [32mBuilding CXX object CMakeFiles/controller.dir/src/controller.cpp.o[0m
+[4.062s] [01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:[m[K In member function ‘[01m[Kvoid Controller::SendSpeed()[m[K’:
+[4.063s] [01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:18:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class rclcpp::Service<interfaces::srv::ChangeSpeed>[m[K’ {aka ‘[01m[Kclass rclcpp::Service<interfaces::srv::ChangeSpeed>[m[K’} has no member named ‘[01m[Kwait_for_service[m[K’
+[4.063s]    18 |         if (!srv_->[01;31m[Kwait_for_service[m[K(std::chrono::seconds(1))) {
+[4.063s]       |                    [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[5.670s] gmake[2]: *** [CMakeFiles/controller.dir/build.make:76：CMakeFiles/controller.dir/src/controller.cpp.o] 错误 1
+[5.671s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/controller.dir/all] 错误 2
+[5.671s] gmake: *** [Makefile:146：all] 错误 2
+[5.675s] Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble LD_LIBRARY_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/speed_control -- -j6 -l6

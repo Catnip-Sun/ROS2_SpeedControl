@@ -1,0 +1,4 @@
+Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/interfaces -- -j6 -l6
+Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/interfaces -- -j6 -l6
+Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/build/interfaces
+Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/build/interfaces

@@ -1,0 +1,11 @@
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:[m[K In member function ‘[01m[Kvoid Controller::SendSpeed()[m[K’:
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:18:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kcli_[m[K’ was not declared in this scope
+   18 |         if (![01;31m[Kcli_[m[K->wait_for_service(std::chrono::seconds(1))) {
+      |              [01;31m[K^~~~[m[K
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:[m[K In constructor ‘[01m[KController::Controller(std::string)[m[K’:
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:27:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcli_[m[K’ was not declared in this scope
+   27 |         [01;31m[Kcli_[m[K=this->create_client<interfaces::srv::ChangeSpeed>("/set_speed");
+      |         [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/controller.dir/build.make:76：CMakeFiles/controller.dir/src/controller.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/controller.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

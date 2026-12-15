@@ -1,0 +1,200 @@
+[0.205s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.206s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7567acc500d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7567acd517e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7567acd517e0>>)
+[0.526s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.527s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.527s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/japser/practise/ROS2_SpeedControl'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.554s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.555s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'ignore'
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'ignore_ament_install'
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extensions ['colcon_pkg']
+[0.556s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'colcon_pkg'
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extensions ['colcon_meta']
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'colcon_meta'
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extensions ['ros']
+[0.557s] Level 1:colcon.colcon_core.package_identification:_identify(interfaces) by extension 'ros'
+[0.562s] DEBUG:colcon.colcon_core.package_identification:Package 'interfaces' with type 'ros.ament_cmake' and name 'interfaces'
+[0.563s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.563s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.563s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.563s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extensions ['ignore', 'ignore_ament_install']
+[0.564s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extension 'ignore'
+[0.564s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extension 'ignore_ament_install'
+[0.564s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extensions ['colcon_pkg']
+[0.564s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extension 'colcon_pkg'
+[0.564s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extensions ['colcon_meta']
+[0.564s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extension 'colcon_meta'
+[0.564s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extensions ['ros']
+[0.564s] Level 1:colcon.colcon_core.package_identification:_identify(speed_control) by extension 'ros'
+[0.566s] DEBUG:colcon.colcon_core.package_identification:Package 'speed_control' with type 'ros.ament_cmake' and name 'speed_control'
+[0.566s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.566s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.566s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.566s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.566s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.611s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.611s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.616s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/japser/practise/ROS2_SpeedControl/install
+[0.617s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/japser/Ros2/fastdds_ws/install
+[0.619s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 319 installed packages in /opt/ros/humble
+[0.641s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_args' from command line to 'None'
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target' from command line to 'None'
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.709s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.709s] DEBUG:colcon.colcon_core.verb:Building package 'interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/japser/practise/ROS2_SpeedControl/build/interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/japser/practise/ROS2_SpeedControl/install/interfaces', 'merge_install': False, 'path': '/home/japser/practise/ROS2_SpeedControl/interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.710s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'cmake_args' from command line to 'None'
+[0.710s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'cmake_target' from command line to 'None'
+[0.710s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.710s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.710s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.710s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.710s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.711s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.711s] Level 5:colcon.colcon_core.verb:set package 'speed_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.711s] DEBUG:colcon.colcon_core.verb:Building package 'speed_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/japser/practise/ROS2_SpeedControl/build/speed_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/japser/practise/ROS2_SpeedControl/install/speed_control', 'merge_install': False, 'path': '/home/japser/practise/ROS2_SpeedControl/speed_control', 'symlink_install': False, 'test_result_base': None}
+[0.711s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.713s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.714s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/japser/practise/ROS2_SpeedControl/interfaces' with build type 'ament_cmake'
+[0.714s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/japser/practise/ROS2_SpeedControl/interfaces'
+[0.718s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.719s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.719s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.742s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/interfaces -- -j6 -l6
+[1.436s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/interfaces -- -j6 -l6
+[1.457s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/build/interfaces
+[1.553s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaces)
+[1.556s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/build/interfaces
+[1.559s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces' for CMake module files
+[1.561s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces' for CMake config files
+[1.561s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'cmake_prefix_path')
+[1.562s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[1.563s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[1.564s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[1.566s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib'
+[1.566s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'ld_library_path_lib')
+[1.567s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/ld_library_path_lib.ps1'
+[1.568s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/ld_library_path_lib.dsv'
+[1.569s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/ld_library_path_lib.sh'
+[1.570s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/bin'
+[1.570s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/pkgconfig/interfaces.pc'
+[1.570s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/python3.10/site-packages'
+[1.571s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/bin'
+[1.572s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.ps1'
+[1.574s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.dsv'
+[1.575s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.sh'
+[1.577s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.bash'
+[1.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.zsh'
+[1.582s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/colcon-core/packages/interfaces)
+[1.584s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaces)
+[1.584s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces' for CMake module files
+[1.586s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces' for CMake config files
+[1.587s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'cmake_prefix_path')
+[1.588s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[1.588s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[1.589s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[1.590s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib'
+[1.590s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'ld_library_path_lib')
+[1.591s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/ld_library_path_lib.ps1'
+[1.592s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/ld_library_path_lib.dsv'
+[1.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/hook/ld_library_path_lib.sh'
+[1.593s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/bin'
+[1.593s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/pkgconfig/interfaces.pc'
+[1.594s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib/python3.10/site-packages'
+[1.594s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/interfaces/bin'
+[1.595s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.ps1'
+[1.596s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.dsv'
+[1.597s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.sh'
+[1.598s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.bash'
+[1.598s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/interfaces/package.zsh'
+[1.599s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/japser/practise/ROS2_SpeedControl/install/interfaces/share/colcon-core/packages/interfaces)
+[1.600s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/japser/practise/ROS2_SpeedControl/speed_control' with build type 'ament_cmake'
+[1.600s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/japser/practise/ROS2_SpeedControl/speed_control'
+[1.601s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.601s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.626s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble LD_LIBRARY_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/speed_control -- -j6 -l6
+[9.503s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble LD_LIBRARY_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/japser/practise/ROS2_SpeedControl/build/speed_control -- -j6 -l6
+[9.507s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble LD_LIBRARY_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/build/speed_control
+[9.542s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(speed_control)
+[9.543s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control' for CMake module files
+[9.545s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/japser/practise/ROS2_SpeedControl/build/speed_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble LD_LIBRARY_PATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/japser/practise/ROS2_SpeedControl/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/japser/practise/ROS2_SpeedControl/build/speed_control
+[9.545s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control' for CMake config files
+[9.546s] Level 1:colcon.colcon_core.shell:create_environment_hook('speed_control', 'cmake_prefix_path')
+[9.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/hook/cmake_prefix_path.ps1'
+[9.547s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/hook/cmake_prefix_path.dsv'
+[9.547s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/hook/cmake_prefix_path.sh'
+[9.548s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/lib'
+[9.549s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/bin'
+[9.549s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/pkgconfig/speed_control.pc'
+[9.549s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/python3.10/site-packages'
+[9.550s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/bin'
+[9.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.ps1'
+[9.552s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.dsv'
+[9.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.sh'
+[9.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.bash'
+[9.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.zsh'
+[9.555s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/colcon-core/packages/speed_control)
+[9.556s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(speed_control)
+[9.557s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control' for CMake module files
+[9.558s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control' for CMake config files
+[9.558s] Level 1:colcon.colcon_core.shell:create_environment_hook('speed_control', 'cmake_prefix_path')
+[9.558s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/hook/cmake_prefix_path.ps1'
+[9.559s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/hook/cmake_prefix_path.dsv'
+[9.560s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/hook/cmake_prefix_path.sh'
+[9.561s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/lib'
+[9.562s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/bin'
+[9.562s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/pkgconfig/speed_control.pc'
+[9.562s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/lib/python3.10/site-packages'
+[9.563s] Level 1:colcon.colcon_core.environment:checking '/home/japser/practise/ROS2_SpeedControl/install/speed_control/bin'
+[9.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.ps1'
+[9.564s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.dsv'
+[9.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.sh'
+[9.566s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.bash'
+[9.567s] INFO:colcon.colcon_core.shell:Creating package script '/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/speed_control/package.zsh'
+[9.568s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/japser/practise/ROS2_SpeedControl/install/speed_control/share/colcon-core/packages/speed_control)
+[9.568s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[9.569s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[9.569s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[9.569s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[9.580s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[9.580s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[9.580s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[9.599s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[9.600s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/japser/practise/ROS2_SpeedControl/install/local_setup.ps1'
+[9.602s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/japser/practise/ROS2_SpeedControl/install/_local_setup_util_ps1.py'
+[9.606s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/japser/practise/ROS2_SpeedControl/install/setup.ps1'
+[9.608s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/japser/practise/ROS2_SpeedControl/install/local_setup.sh'
+[9.609s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/japser/practise/ROS2_SpeedControl/install/_local_setup_util_sh.py'
+[9.611s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/japser/practise/ROS2_SpeedControl/install/setup.sh'
+[9.614s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/japser/practise/ROS2_SpeedControl/install/local_setup.bash'
+[9.615s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/japser/practise/ROS2_SpeedControl/install/setup.bash'
+[9.617s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/japser/practise/ROS2_SpeedControl/install/local_setup.zsh'
+[9.618s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/japser/practise/ROS2_SpeedControl/install/setup.zsh'

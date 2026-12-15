@@ -9,6 +9,7 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
+find_package(interfaces REQUIRED)
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
   # the following line skips the linter which checks for copyrights
@@ -24,7 +25,7 @@ endif()
 
 
 add_executable(controller src/controller.cpp)
-ament_target_dependencies(controller rclcpp std_msgs)
+ament_target_dependencies(controller rclcpp std_msgs interfaces)
 add_executable(car src/car.cpp)
 ament_target_dependencies(car rclcpp std_msgs)
 install(TARGETS 

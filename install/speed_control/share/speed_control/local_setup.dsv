@@ -1,0 +1,2 @@
+source;share/speed_control/environment/ament_prefix_path.sh
+source;share/speed_control/environment/path.sh

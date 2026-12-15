@@ -1,0 +1,7 @@
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:[m[K In member function ‘[01m[Kvoid Controller::SendSpeed()[m[K’:
+[01m[K/home/japser/practise/ROS2_SpeedControl/speed_control/src/controller.cpp:18:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class rclcpp::Service<interfaces::srv::ChangeSpeed>[m[K’ {aka ‘[01m[Kclass rclcpp::Service<interfaces::srv::ChangeSpeed>[m[K’} has no member named ‘[01m[Kwait_for_service[m[K’
+   18 |         if (!srv_->[01;31m[Kwait_for_service[m[K(std::chrono::seconds(1))) {
+      |                    [01;31m[K^~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/controller.dir/build.make:76：CMakeFiles/controller.dir/src/controller.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/controller.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2
